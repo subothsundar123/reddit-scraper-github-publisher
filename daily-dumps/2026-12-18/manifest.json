@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "collection_date": "2026-12-18",
+  "generated_at": "2026-12-17T23:48:45.923627+00:00",
+  "files": [
+    {
+      "path": "daily-dumps/2026-12-18/posts.jsonl.gz",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "bytes": 20
+    },
+    {
+      "path": "daily-dumps/2026-12-18/comments.jsonl.gz",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "bytes": 20
+    },
+    {
+      "path": "daily-dumps/2026-12-18/summary.json",
+      "sha256": "3fcef21d6eb29169f96540855901e1587bda6b08fb643723e055f201b38d091f",
+      "bytes": 4531
+    },
+    {
+      "path": "daily-dumps/2026-12-18/signals.jsonl.gz",
+      "sha256": "bfcd74d502dd8b32356c3d5f07872b732c86c543324d8ae5441f508e9cbd7ff9",
+      "bytes": 193422
+    },
+    {
+      "path": "daily-dumps/2026-12-18/tradingview_signals.jsonl.gz",
+      "sha256": "b5aaedaa9e0aece5f106ddf544487f0d6b4b9676d4dce7004dc592b4d28b502f",
+      "bytes": 43676
+    },
+    {
+      "path": "daily-dumps/2026-12-18/tradingview_summary.json",
+      "sha256": "71eb8800565ccef62a2e0730dcd7b416b08da655e788b04ed7406a03c1f94d64",
+      "bytes": 770
+    }
+  ]
+}
