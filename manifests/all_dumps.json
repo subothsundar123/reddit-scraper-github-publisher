@@ -1301,7 +1301,15 @@
       "comments": 0,
       "signals": 386,
       "tradingview_signals": 151
+    },
+    {
+      "collection_date": "2026-12-24",
+      "manifest": "daily-dumps/2026-12-24/manifest.json",
+      "posts": 0,
+      "comments": 0,
+      "signals": 372,
+      "tradingview_signals": 150
     }
   ],
-  "updated_at": "2026-12-23T00:41:05.075629+00:00"
+  "updated_at": "2026-12-24T00:41:48.605343+00:00"
 }
