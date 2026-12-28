@@ -1,0 +1,36 @@
+{
+  "collection_date": "2026-12-28",
+  "source": "tradingview",
+  "ideas": 127,
+  "publication_range": {
+    "earliest": "2026-12-10T16:53:50.000Z",
+    "latest": "2026-12-27T23:37:33.000Z"
+  },
+  "channels": {
+    "recent_all": 72,
+    "popular_all": 33,
+    "editors_picks": 22
+  },
+  "idea_types": {
+    "unknown": 59,
+    "Long": 39,
+    "Short": 14,
+    "Education": 15
+  },
+  "directions": {
+    "education": 74,
+    "long": 39,
+    "short": 14
+  },
+  "source_methods": {
+    "tradingview_public_html": 127
+  },
+  "evidence_quality": {
+    "public_tradingview_page": 127
+  },
+  "engagement": {
+    "boosts": 1519,
+    "comments": 220
+  },
+  "collection_scope": "All publicly accessible ideas returned by configured TradingView feeds; no keyword gate is applied."
+}
