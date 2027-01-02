@@ -1373,7 +1373,15 @@
       "comments": 0,
       "signals": 371,
       "tradingview_signals": 150
+    },
+    {
+      "collection_date": "2027-01-02",
+      "manifest": "daily-dumps/2027-01-02/manifest.json",
+      "posts": 0,
+      "comments": 0,
+      "signals": 370,
+      "tradingview_signals": 127
     }
   ],
-  "updated_at": "2027-01-01T01:33:04.941505+00:00"
+  "updated_at": "2027-01-02T01:30:10.213653+00:00"
 }
